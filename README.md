@@ -91,3 +91,4 @@ Spring Boot practice: classes from the projects I built while learning Spring (R
 | 2026-12-08 | [Orders.java](daily/2026-12-08/ShopKart/src/main/java/com/itvedant/shopkart/models/Orders.java) | Learning entity models in a Spring Boot e-commerce project |
 | 2026-12-08 | [OrderProjection.java](daily/2026-12-08/ShopKart/src/main/java/com/itvedant/shopkart/models/OrderProjection.java) | Learning entity models in a Spring Boot e-commerce project |
 | 2026-12-08 | [OrderDetailRepository.java](daily/2026-12-08/ShopKart/src/main/java/com/itvedant/shopkart/repositories/OrderDetailRepository.java) | Learning repositories in a Spring Boot e-commerce project |
+| 2026-12-08 | [OrderDetailsController.java](daily/2026-12-08/ShopKart/src/main/java/com/itvedant/shopkart/controllers/OrderDetailsController.java) | Learning REST controllers in a Spring Boot e-commerce project |
