@@ -97,3 +97,4 @@ Spring Boot practice: classes from the projects I built while learning Spring (R
 | 2026-12-09 | [OrderDetailService.java](daily/2026-12-09/ShopKart/src/main/java/com/itvedant/shopkart/services/OrderDetailService.java) | Learning the service layer in a Spring Boot e-commerce project |
 | 2026-12-09 | [PaymentController.java](daily/2026-12-09/ShopKart/src/main/java/com/itvedant/shopkart/controllers/PaymentController.java) | Learning REST controllers in a Spring Boot e-commerce project |
 | 2026-12-09 | [OrdersRepository.java](daily/2026-12-09/ShopKart/src/main/java/com/itvedant/shopkart/repositories/OrdersRepository.java) | Learning repositories in a Spring Boot e-commerce project |
+| 2026-12-09 | [OrderService.java](daily/2026-12-09/ShopKart/src/main/java/com/itvedant/shopkart/services/OrderService.java) | Learning the service layer in a Spring Boot e-commerce project |
